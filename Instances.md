@@ -4,12 +4,10 @@
 
 Solo instance - Low Difficulty
 
-    - Blessed Token
-        - 1% drop chance on Trash Mobs
-        - 100% drop chance on Bosses - 5 max per player
     - Item Drops:
-        - Uncommon and Rare from Trash
-        - Epic from Bosses
+        - Blessed Token
+            - 0.5% drop chance on Trash Mobs
+            - 20% drop chance on Bosses - 1 max per player
         - Fire Stones Quest Item
             - 85% drop chance
     - Quests:
@@ -18,13 +16,29 @@ Solo instance - Low Difficulty
         - Use <Name Here> on <Boss Name> when he drops to 20% health.
         - Talk to <Quest Guy> and let him Summon <Fire Name Here>.
     - Bosses:
-
+        - <Fire Elemental Name Here>
+        - <Fire Elemental Name Here>
+        - <Orc Boss Name Here>
+        - <Orc Boss Name Here>
 
 ###Deadmines:
 
 3 Man Min - Medium Difficulty
 
-    
+    - Item Drops:
+        - Blessed Token
+            - 1% drop chance on Trash Mobs
+            - 100% drop chance on Bosses - 4 max per player
+    - Quests:
+        - Kill <6> Parrots and 12 Buckwater Sailor at the Docks.
+        - Kill 8 Miners and collect 5 Deadmines Minerals.
+        - Head of <goblin next to Edwin> and Head of Edwin van Cleef.
+        - Obtain Cookie's Weapon.
+    - Bosses:
+        - 
+        - 
+        - 
+        - 
 
 
 ###Shadowfang Keep:
@@ -33,8 +47,8 @@ Solo instance - Low Difficulty
 
     - Item Drops:
         - Blessed Token
-            - 1% drop chance on Trash Mobs
-            - 100% drop chance on Bosses - 5 max per player
+            - 5% drop chance on Trash Mobs
+            - 100% drop chance on Bosses - 10 max per player
         - Uncommon and Rare from Trash
         - Epic from Bosses
         - Wolf's Fang Quest Item
@@ -46,6 +60,11 @@ Solo instance - Low Difficulty
         - Collect the head of <Boss Name> and return to <Quest Giver>.
         - Use the <Reviver Item> on General <Name Here> and help him fight <Boss Name>.
         - Use the <Howl Horn> to call upon <Boss Name>.
+    - Bosses:
+        - 
+        - 
+        - 
+        - 
 
 
 ###Next Instance
