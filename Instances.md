@@ -24,11 +24,13 @@ Solo instance - Low Difficulty
     - Item Level: ... drops
     - Wolf's Fang Quest Item
         - 12% drop chance
+    - Wolf's Hair Quest Item
+        - 58% drop chance
     - Quests
-        -
-        -
-        -
-        -
+        - Collect 3 Wolf Fangs and 8 Wolf Hairs
+        - Collect the head of <Boss Name> and return to <Quest Giver>
+        - Use the <Reviver Item> on General <Name Here> and help him fight <Boss Name>
+        - Use the <Howl Horn> to call upon <Boss Name>
 
 
 ###Next Instance
