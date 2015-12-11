@@ -27,8 +27,8 @@ Solo instance - Low Difficulty
         - 88% healthpct: Makes it fire rain at various locations around <Boss Name>.
         - 75% Healthpct: Create a firewall that runs from side 1 to side 2.
         - 62% Healthpct: Spawn 4 fire elementals that fight for <Boss Name> dealing 23 Damage
-        - 55% Healthpct: 
-        - 38% Healthpct:
+        - 55% Healthpct: Create a fire pool dealing 11 damage per 3 seconds
+        - 38% Healthpct: 
         - 22% Healthpct:
         - 8% Healthpct: <Boss Name Yells:> No, this can't be true, I need to... I won't be destroyed by some knights.... I am greater than this!
         - 1% Healthpct: <Boss Name Yells:> You have defeated me... I will come back!
