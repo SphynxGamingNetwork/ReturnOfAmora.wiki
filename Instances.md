@@ -21,6 +21,18 @@ Solo instance - Low Difficulty
         - <Orc Boss Name Here>
         - <Orc Boss Name Here>
 
+    - Boss Name Here:
+        - Greets with:
+            - Welcome to my lair of fire, the Seas of Fire will burn under your feet, Searing your Humiliating body slowly until you are burned down to ashes!
+        - 88% healthpct: Makes it fire rain at various locations around <Boss Name>.
+        - 75% Healthpct: Create a firewall that runs from side 1 to side 2.
+        - 62% Healthpct: Spawn 4 fire elementals that fight for <Boss Name> dealing 23 Damage
+        - 55% Healthpct: 
+        - 38% Healthpct:
+        - 22% Healthpct:
+        - 8% Healthpct: <Boss Name Yells:> No, this can't be true, I need to... I won't be destroyed by some knights.... I am greater than this!
+        - 1% Healthpct: <Boss Name Yells:> You have defeated me... I will come back!
+
 ###Deadmines:
 
 3 Man Min - Medium Difficulty
